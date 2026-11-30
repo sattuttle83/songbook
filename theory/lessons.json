@@ -120,5 +120,22 @@
       "movable-shapes",
       "ear-half-whole"
     ]
+  },
+  {
+    "n": 8,
+    "date": "2026-11-30",
+    "title": "G major in one spot: open position",
+    "unit": "Unit 2 · The major scale",
+    "minutes": 15,
+    "summary": "Play G major across all six strings without moving your hand: two octaves in open position, one finger per fret, and the scale notes hiding under your G, C and D chords.",
+    "file": "lessons/008-g-major-open-position.html",
+    "topics": [
+      "G-major-open-position",
+      "scale-fingering",
+      "G-major-scale",
+      "scale-in-chords",
+      "major-formula",
+      "ear-major-scale"
+    ]
   }
 ]

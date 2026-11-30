@@ -38,7 +38,7 @@ Quiz results arrive as GitHub issues titled `Results: Lesson N — X/Y` (the stu
 **Unit 2 · The major scale**
 6. Whole and half steps: the W-W-H-W-W-W-H formula ✅ (published as Lesson 5; C major on the B string, E major and the G/F♯ teaser)
 7. Building the G major scale (one F♯), playing it on one string ✅ (published as Lesson 6; G string and low E string, the use-each-letter-once rule, and the F♯ inside the D chord)
-8. The major scale in one position (G, open position)
+8. The major scale in one position (G, open position) ✅ (published as Lesson 8; two octaves G to G, one finger per fret, scale notes inside G/C/D)
 9. C, D, A and E major: which sharps each key has
 10. Friday review: hear and build major scales
 
@@ -112,3 +112,4 @@ Widgets provided by `assets/course.js`:
 - 2026-11-25 (Wed): Lesson 5 (whole/half steps & the W-W-H-W-W-W-H major scale formula) published. No results issues yet, so followed the plan. New topic slugs: `major-formula`, `major-scale-one-string`, `major-scale-notes`, `ear-major-scale`. Thursday continues with syllabus #7 (G major on one string); Friday 11/27 is the review (Unit 1 roots + this week's scale work).
 - 2026-11-26 (Thu): Lesson 6 (building the G major scale) published. No results issues yet, so followed the plan. New topic slugs: `G-major-scale`, `scale-letter-rule`, `scale-in-chords`. Friday 11/27 is the review (Unit 1 roots/sharps + major formula + G major) with a G-C-D to play.
 - 2026-11-27 (Fri): Lesson 7 (Friday review: roots, recipe & G major at work) published. No results issues yet, so followed the plan. Covered syllabus #5 (E/A name-that-note game, sharps included) plus this week's recipe and G major; "put it to work" was G – C – G – D – G with a G-A-B walk into C, then the power-chord version slid up a whole step to A – D – E. 10-question quiz, all reused slugs. Monday continues with syllabus #8 (G major in one position).
+- 2026-11-30 (Mon): Lesson 8 (G major in one spot: open position) published. No results issues yet, so followed the plan. New topic slugs: `G-major-open-position`, `scale-fingering`. Tuesday continues with syllabus #9 (C, D, A and E major and their sharps); Friday 12/4 is the review.
