@@ -137,5 +137,23 @@
       "major-formula",
       "ear-major-scale"
     ]
+  },
+  {
+    "n": 9,
+    "date": "2026-12-01",
+    "title": "C, D, A & E major: which sharps each key has",
+    "unit": "Unit 2 · The major scale",
+    "minutes": 15,
+    "summary": "Run the recipe on C, D, A and E, learn the F♯-C♯-G♯-D♯ order and two shortcuts, play each key in open position, and spot the sharps inside D, A, E and B7.",
+    "file": "lessons/009-keys-and-sharps.html",
+    "topics": [
+      "key-sharps",
+      "sharps-order",
+      "last-sharp-rule",
+      "key-chain",
+      "scale-in-chords",
+      "major-formula",
+      "ear-major-scale"
+    ]
   }
 ]
