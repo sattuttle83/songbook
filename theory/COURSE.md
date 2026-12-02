@@ -43,7 +43,7 @@ Quiz results arrive as GitHub issues titled `Results: Lesson N — X/Y` (the stu
 10. Friday review: hear and build major scales
 
 **Unit 3 · Keys & the number system**
-11. Scale degrees: numbering the notes 1–7
+11. Scale degrees: numbering the notes 1–7 ✅ (published as Lesson 10; same tune in G and D, G and D major by number, the 7 pulling home, G – C – G – D as 1 – 4 – 1 – 5)
 12. The 1-4-5 in G, C, D, A and E: the three chords that run most country songs
 13. Nashville number system: reading a number chart
 14. Transposing with numbers, and how the capo really works (capo + shapes = new key)
@@ -114,3 +114,4 @@ Widgets provided by `assets/course.js`:
 - 2026-11-27 (Fri): Lesson 7 (Friday review: roots, recipe & G major at work) published. No results issues yet, so followed the plan. Covered syllabus #5 (E/A name-that-note game, sharps included) plus this week's recipe and G major; "put it to work" was G – C – G – D – G with a G-A-B walk into C, then the power-chord version slid up a whole step to A – D – E. 10-question quiz, all reused slugs. Monday continues with syllabus #8 (G major in one position).
 - 2026-11-30 (Mon): Lesson 8 (G major in one spot: open position) published. No results issues yet, so followed the plan. New topic slugs: `G-major-open-position`, `scale-fingering`. Tuesday continues with syllabus #9 (C, D, A and E major and their sharps); Friday 12/4 is the review.
 - 2026-12-01 (Tue): Lesson 9 (C, D, A & E major: which sharps each key has) published. No results issues yet, so followed the plan. New topic slugs: `key-sharps`, `sharps-order`, `last-sharp-rule`, `key-chain`. Wed/Thu continue into Unit 3 (#11 scale degrees, #12 the 1-4-5); Friday 12/4 is the review (syllabus #10: hear and build major scales, plus keys and sharps).
+- 2026-12-02 (Wed): Lesson 10 (scale degrees: numbering the notes 1 to 7) published. No results issues yet, so followed the plan. New topic slugs: `scale-degrees`, `note-to-degree`, `degree-to-note`, `chord-numbers`, `ear-scale-degrees`. Thursday continues with syllabus #12 (the 1-4-5 in G, C, D, A, E); Friday 12/4 is the review (syllabus #10 plus keys, sharps and scale numbers).

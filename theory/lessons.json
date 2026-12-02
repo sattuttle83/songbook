@@ -155,5 +155,22 @@
       "major-formula",
       "ear-major-scale"
     ]
+  },
+  {
+    "n": 10,
+    "date": "2026-12-02",
+    "title": "Scale degrees: numbering the notes 1 to 7",
+    "unit": "Unit 3 · Keys & the number system",
+    "minutes": 15,
+    "summary": "Number the notes of a major scale 1 to 7, hear the same tune in G and D, play G and D major by number, feel the 7 pull home, and see G – C – G – D as 1 – 4 – 1 – 5.",
+    "file": "lessons/010-scale-degrees.html",
+    "topics": [
+      "scale-degrees",
+      "note-to-degree",
+      "degree-to-note",
+      "chord-numbers",
+      "scale-in-chords",
+      "ear-scale-degrees"
+    ]
   }
 ]
