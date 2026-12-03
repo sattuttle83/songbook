@@ -172,5 +172,22 @@
       "scale-in-chords",
       "ear-scale-degrees"
     ]
+  },
+  {
+    "n": 11,
+    "date": "2026-12-03",
+    "title": "The 1-4-5: three chords that run country music",
+    "unit": "Unit 3 · Keys & the number system",
+    "minutes": 15,
+    "summary": "Find the 1, 4 and 5 chords in G, C, D, A and E (small F for C, B7 for E), use the 1-4-5 box to find them anywhere on the neck, and see why one key's 5 is the next key's 1.",
+    "file": "lessons/011-one-four-five.html",
+    "topics": [
+      "one-four-five",
+      "chord-numbers",
+      "145-box",
+      "five-seven",
+      "key-chain",
+      "ear-four-five"
+    ]
   }
 ]
