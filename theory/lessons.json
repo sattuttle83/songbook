@@ -189,5 +189,26 @@
       "key-chain",
       "ear-four-five"
     ]
+  },
+  {
+    "n": 12,
+    "date": "2026-12-04",
+    "title": "Friday review: scales, keys & a 1-4-5 in four keys",
+    "unit": "Unit 3 · Keys & the number system",
+    "minutes": 15,
+    "summary": "Hear a right and wrong major scale, build A major up the A string, review your five keys and their sharps, number E major on the bass strings, and play one eight-bar 1-4-5 in G, D, A and C.",
+    "file": "lessons/012-friday-review-scales-keys.html",
+    "topics": [
+      "major-formula",
+      "major-scale-one-string",
+      "key-sharps",
+      "major-scale-notes",
+      "last-sharp-rule",
+      "degree-to-note",
+      "note-to-degree",
+      "chord-numbers",
+      "ear-major-scale",
+      "ear-four-five"
+    ]
   }
 ]
