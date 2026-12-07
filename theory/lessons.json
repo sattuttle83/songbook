@@ -210,5 +210,22 @@
       "ear-major-scale",
       "ear-four-five"
     ]
+  },
+  {
+    "n": 13,
+    "date": "2026-12-07",
+    "title": "Nashville numbers: reading a number chart",
+    "unit": "Unit 3 · Keys & the number system",
+    "minutes": 15,
+    "summary": "Read a Nashville number chart: one number per bar, split bars and the 5⁷, then play the same 16-bar chart in G, D and A without rewriting it.",
+    "file": "lessons/013-nashville-number-charts.html",
+    "topics": [
+      "number-chart",
+      "chart-to-chords",
+      "split-bar",
+      "chart-symbols",
+      "chord-numbers",
+      "ear-number-chart"
+    ]
   }
 ]
