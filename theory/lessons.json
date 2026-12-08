@@ -227,5 +227,20 @@
       "chord-numbers",
       "ear-number-chart"
     ]
+  },
+  {
+    "n": 14,
+    "date": "2026-12-08",
+    "title": "Transposing with numbers & how the capo really works",
+    "unit": "Unit 3 · Keys & the number system",
+    "minutes": 15,
+    "summary": "Move a song to a new key with numbers, then keep your shapes and let the capo do it: shape + capo fret = the real key, a capo chart for G, C, D, A and E shapes, and reading \"Capo 3\" on a chord sheet.",
+    "file": "lessons/014-transposing-and-the-capo.html",
+    "topics": [
+      "transposing",
+      "capo-key",
+      "capo-fret",
+      "ear-number-chart"
+    ]
   }
 ]
