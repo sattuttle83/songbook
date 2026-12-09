@@ -242,5 +242,20 @@
       "capo-fret",
       "ear-number-chart"
     ]
+  },
+  {
+    "n": 15,
+    "date": "2026-12-09",
+    "title": "Triads: why a C chord is C, E and G",
+    "unit": "Unit 4 · How chords are built",
+    "minutes": 15,
+    "summary": "Every major chord is three notes: the root, 3rd and 5th of its own major scale. Skip a letter, take a letter, let the key pick the sharps, then find the triads inside G, C, D, A and E and two little C shapes up the neck.",
+    "file": "lessons/015-triads-root-third-fifth.html",
+    "topics": [
+      "triad-recipe",
+      "triad-spelling",
+      "chord-tones",
+      "ear-triad"
+    ]
   }
 ]
