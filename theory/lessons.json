@@ -257,5 +257,22 @@
       "chord-tones",
       "ear-triad"
     ]
+  },
+  {
+    "n": 16,
+    "date": "2026-12-10",
+    "title": "Major vs. minor: one note makes the difference",
+    "unit": "Unit 4 · How chords are built",
+    "minutes": 15,
+    "summary": "A minor chord is a major chord with the 3rd dropped one fret. Hear E/Em, A/Am and D/Dm, count 3 vs. 4 frets from the root, spell Am, Em, Dm, Gm and Cm, flip barre shapes to minor, and play G – Em – C – D.",
+    "file": "lessons/016-major-vs-minor.html",
+    "topics": [
+      "minor-triad",
+      "minor-third",
+      "minor-shapes",
+      "triad-spelling",
+      "chord-tones",
+      "ear-major-minor"
+    ]
   }
 ]

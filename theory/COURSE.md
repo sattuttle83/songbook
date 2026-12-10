@@ -51,7 +51,7 @@ Quiz results arrive as GitHub issues titled `Results: Lesson N — X/Y` (the stu
 
 **Unit 4 · How chords are built**
 16. Triads: root, 3rd, 5th. Why C is C-E-G ✅ (published as Lesson 15; skip-a-letter recipe, the key picks the sharps, root/3rd/5th inside open C, G and D, triad table for G/C/D/A/E/F, C-E-G across the neck and two small C triads xxx553 and xxx988, D-F-A teased as tomorrow's D minor)
-17. Major vs. minor: one note makes the difference (hear it)
+17. Major vs. minor: one note makes the difference (hear it) ✅ (published as Lesson 16; E/Em, A/Am, D/Dm by ear and by shape, 1-♭3-5, 3 vs. 4 frets from the root on the A string, minor spelling table for A/E/D/G/C, F/Fm and B/Bm barre shapes, power chords have no 3rd, G – Em – C – D as 1 – 6- – 4 – 5)
 18. The chords in a key: 1, 2m, 3m, 4, 5, 6m (and why the 6m is the sad chord)
 19. 7th chords: the dominant 7 (G7, D7, A7) and why it pulls home
 20. Friday review: build and name chords
@@ -120,3 +120,4 @@ Widgets provided by `assets/course.js`:
 - 2026-12-07 (Mon): Lesson 13 (Nashville numbers: reading a number chart) published. No results issues yet, so followed the plan. New topic slugs: `number-chart`, `chart-to-chords`, `split-bar`, `chart-symbols`, `ear-number-chart`. D7 (xx0212), A7 (x02020) and E7 (020100) introduced as 5⁷ chords. Tuesday continues with syllabus #14 (transposing with numbers & the capo); Friday 12/11 review can use number charts and capo keys.
 - 2026-12-08 (Tue): Lesson 14 (transposing with numbers & how the capo really works) published. No results issues yet, so followed the plan. New topic slugs: `transposing`, `capo-key`, `capo-fret`. Wed/Thu start Unit 4 (#16 triads, #17 major vs. minor); Friday 12/11 is the review (syllabus #15: number charts, transposing and capo keys, 1-4-5 in four keys).
 - 2026-12-09 (Wed): Lesson 15 (triads: why a C chord is C, E and G) published. No results issues yet, so followed the plan. New topic slugs: `triad-recipe`, `triad-spelling`, `chord-tones`, `ear-triad`. Thursday continues with syllabus #17 (major vs. minor); Friday 12/11 is the review (syllabus #15: number charts, transposing and capo keys, plus this week's triads).
+- 2026-12-10 (Thu): Lesson 16 (major vs. minor: one note makes the difference) published. No results issues yet, so followed the plan. New topic slugs: `minor-triad`, `minor-third`, `minor-shapes`, `ear-major-minor`. Em (022000), Am (x02210), Dm (xx0231), Fm (133111) and Bm (x24432) introduced. Friday 12/11 is the review (syllabus #15: number charts, transposing and capo keys, plus triads and major/minor).
