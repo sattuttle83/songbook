@@ -274,5 +274,25 @@
       "chord-tones",
       "ear-major-minor"
     ]
+  },
+  {
+    "n": 17,
+    "date": "2026-12-11",
+    "title": "Friday review: one chart, three keys, and what's inside the chords",
+    "unit": "Unit 4 · How chords are built",
+    "minutes": 15,
+    "summary": "Read a 16-bar number chart with a 6- in it, play it in G, swap letters to move it to C (with G7), then capo 2 with G shapes for A. Spell every chord, hear major vs. minor, and find F♯m on the bass strings.",
+    "file": "lessons/017-friday-review-charts-capo-chords.html",
+    "topics": [
+      "chart-to-chords",
+      "chart-symbols",
+      "split-bar",
+      "transposing",
+      "capo-key",
+      "capo-fret",
+      "minor-triad",
+      "triad-spelling",
+      "ear-major-minor"
+    ]
   }
 ]
