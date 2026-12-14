@@ -294,5 +294,21 @@
       "triad-spelling",
       "ear-major-minor"
     ]
+  },
+  {
+    "n": 18,
+    "date": "2026-12-14",
+    "title": "The chords in a key: which come out major, which come out minor",
+    "unit": "Unit 4 · How chords are built",
+    "minutes": 15,
+    "summary": "Build a chord on every note of the G scale and the family falls out: 1, 4, 5 major; 2-, 3-, 6- minor. Count the 3rds on the low E string, read the family in G, C, D, A and E, hear why the 6- is G's relative minor, and play 1 – 6- – 2- – 5 in G and C.",
+    "file": "lessons/018-chords-in-a-key.html",
+    "topics": [
+      "chords-in-key",
+      "diatonic-quality",
+      "relative-minor",
+      "chart-to-chords",
+      "ear-major-minor"
+    ]
   }
 ]

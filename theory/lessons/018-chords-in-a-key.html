@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#eef0f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10131a" media="(prefers-color-scheme: dark)">
+<title>Lesson 18 · The chords in a key: which come out major, which come out minor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/course.css">
+<script src="../assets/course.js"></script>
+<style>
+  table.triads td, table.triads th{ text-align:center; }
+  table.triads td:first-child, table.triads th:first-child{ text-align:left; }
+</style>
+</head>
+<body data-lesson="18">
+<div class="wrap">
+  <div class="topbar"><a href="../">← Course</a><span>Lesson 18 · ~15 min</span></div>
+
+  <div class="kicker" style="margin-top:22px">Unit 4 · How chords are built</div>
+  <h1>The chords in a key: which come out major, which come out minor</h1>
+  <p class="lede">Every key comes with its own family of chords. Three are major, three are minor, and it's the same pattern in every key. Today you'll see where that pattern comes from, and why the 6 minor is the one that brings the ache.</p>
+
+  <h2>Hear the family first</h2>
+  <p>Here are the six everyday chords in the key of G, in order, then back home to G:</p>
+  <div class="chords" data-chords="G:320003, Am:x02210, Bm:x24432, C:x32010, D:xx0232, Em:022000"></div>
+  <button class="play" data-progression="320003 x02210 x24432 x32010 xx0232 022000 320003" data-gap="1.2">Hear G, Am, Bm, C, D, Em, G</button>
+  <p>You already know four of these cold. The 1, 4 and 5 (G, C, D) are your three-chord-song chords from Lesson 11. Em showed up as the 6- last week. Today fills in the rest of the family and explains why each one is major or minor.</p>
+  <p>Bm is a barre chord. If it's a fight, use the small one for now: <b>xx4432</b>, just the top four strings.</p>
+  <div class="chords" data-chords="Bm (small):xx4432"></div>
+
+  <h2>Where the family comes from</h2>
+  <p>Take the G major scale: <b>G A B C D E F♯</b>. Now build a chord on each note with the triad recipe from Lesson 15, skip a letter, take a letter. The one rule: <b>only use notes from the scale</b>. No sneaking in sharps the key doesn't have.</p>
+  <div class="notes-row">
+    <span class="nat">G</span><span class="nat">A</span><span class="nat">B</span><span class="nat">C</span><span class="nat">D</span><span class="nat">E</span><span>F♯</span>
+  </div>
+  <table class="triads">
+    <tr><th>Number</th><th>Notes</th><th>3rd is…</th><th>Chord</th></tr>
+    <tr><td><b>1</b></td><td>G, B, D</td><td>4 frets up</td><td><b>G</b></td></tr>
+    <tr><td><b>2</b></td><td>A, C, E</td><td>3 frets up</td><td><b>Am</b></td></tr>
+    <tr><td><b>3</b></td><td>B, D, F♯</td><td>3 frets up</td><td><b>Bm</b></td></tr>
+    <tr><td><b>4</b></td><td>C, E, G</td><td>4 frets up</td><td><b>C</b></td></tr>
+    <tr><td><b>5</b></td><td>D, F♯, A</td><td>4 frets up</td><td><b>D</b></td></tr>
+    <tr><td><b>6</b></td><td>E, G, B</td><td>3 frets up</td><td><b>Em</b></td></tr>
+  </table>
+  <p>Look at the 2. An A <i>major</i> chord would need C♯. But the key of G has a plain C, so the chord comes out A, C, E. That's A minor. Same story on the 3 (B major needs D♯, the key has D) and the 6 (E major needs G♯, the key has G).</p>
+  <div class="callout">
+    <b>The one thing to memorize today</b>
+    In every major key: <b>1, 4 and 5 are major. 2, 3 and 6 are minor.</b> On a number chart that's 1, 2-, 3-, 4, 5, 6-. Learn it once and it works in all twelve keys.
+  </div>
+  <p style="color:var(--muted);font-size:.92rem">There's a 7th one too: F♯, A, C, called F♯ <i>diminished</i>. Both of its 3rds are small, so it sounds tense and unsettled. Country and gospel hardly ever use it as a plain chord, so set it aside for now.</p>
+
+  <h2>Count it on the low E string</h2>
+  <p>Here's the G major scale on your thickest string, from G at the 3rd fret up to G at the 15th:</p>
+  <div class="fretboard" data-frets="15" data-marks="6:3:G,6:5:A,6:7:B,6:8:C,6:10:D,6:12:E,6:14:F♯,6:15:G"></div>
+  <p>For each chord, the 3rd is <b>two dots up</b> from the root. Count the frets between them:</p>
+  <ul>
+    <li><b>G</b> (3) to <b>B</b> (7): 4 frets. Major.</li>
+    <li><b>A</b> (5) to <b>C</b> (8): 3 frets. Minor.</li>
+    <li><b>B</b> (7) to <b>D</b> (10): 3 frets. Minor.</li>
+    <li><b>C</b> (8) to <b>E</b> (12): 4 frets. Major.</li>
+    <li><b>D</b> (10) to <b>F♯</b> (14): 4 frets. Major.</li>
+    <li><b>E</b> (12) to <b>G</b> (15): 3 frets. Minor.</li>
+  </ul>
+  <div class="try">On your guitar's low E string, play each pair: root, then the 3rd two scale notes up. 3 and 7, 5 and 8, 7 and 10, 8 and 12, 10 and 14, 12 and 15. Say "happy" or "sad" after each pair. You'll hear the same major, minor, minor, major, major, minor pattern the chords made.</div>
+
+  <h2>The family in five keys</h2>
+  <p>Same pattern, different letters. These are the five keys you play in most:</p>
+  <table class="triads">
+    <tr><th>Key</th><th>1</th><th>2-</th><th>3-</th><th>4</th><th>5</th><th>6-</th></tr>
+    <tr><td><b>G</b></td><td>G</td><td>Am</td><td>Bm</td><td>C</td><td>D</td><td>Em</td></tr>
+    <tr><td><b>C</b></td><td>C</td><td>Dm</td><td>Em</td><td>F</td><td>G</td><td>Am</td></tr>
+    <tr><td><b>D</b></td><td>D</td><td>Em</td><td>F♯m</td><td>G</td><td>A</td><td>Bm</td></tr>
+    <tr><td><b>A</b></td><td>A</td><td>Bm</td><td>C♯m</td><td>D</td><td>E</td><td>F♯m</td></tr>
+    <tr><td><b>E</b></td><td>E</td><td>F♯m</td><td>G♯m</td><td>A</td><td>B</td><td>C♯m</td></tr>
+  </table>
+  <p>Two handy things fall out of this table. First, the key of C is all open chords, no barres at all. Second, if a chord sheet in G suddenly shows an <b>E</b> (major), that's not a mistake. It's a chord stepping outside the family on purpose, and we'll get to those in Unit 5.</p>
+  <button class="play" data-progression="x32010 xx0231 022000 xx3211 320003 x02210 x32010" data-gap="1.2">Hear the family in C</button>
+
+  <h2>Why the 6- is the sad one</h2>
+  <p>All three minor chords sound darker, so why does the 6- get the reputation? Because it's the minor chord that's closest kin to home.</p>
+  <p>Play the G major scale, then play the very same seven notes starting on E instead of G:</p>
+  <button class="play" data-notes="G3 A3 B3 C4 D4 E4 F#4 G4" data-gap="0.32">G to G: sounds like home, bright</button>
+  <button class="play" data-notes="E3 F#3 G3 A3 B3 C4 D4 E4" data-gap="0.32">E to E: same notes, sounds lonesome</button>
+  <p>Not one note changed. Only the home base moved, from the 1 down to the 6, and the whole thing turns minor. That's why Em is called G's <b>relative minor</b>: it's G's own family wearing a sadder face. And remember from Friday, Em and G share two of their three notes (G and B). So when a song in G drops to Em, it feels like the same house, just with the lights turned down. Songwriters reach for the 6- when a line needs a little heartache without leaving home.</p>
+  <ul>
+    <li>Key of G → relative minor is <b>Em</b></li>
+    <li>Key of C → <b>Am</b></li>
+    <li>Key of D → <b>Bm</b></li>
+  </ul>
+  <p style="color:var(--muted);font-size:.92rem">Quick way to find it: from the 1, go down three frets. G down three frets is E. C down three is A. D down three is B.</p>
+
+  <h2>Put it to work: 1 – 6- – 2- – 5</h2>
+  <p>This one uses three of the family at once and turns up all over older country, gospel and pop. In G it's G – Em – Am – D:</p>
+  <div class="chords" data-chords="G:320003, Em:022000, Am:x02210, D:xx0232"></div>
+  <button class="play" data-progression="320003 022000 x02210 xx0232 320003" data-gap="1.2">Hear G – Em – Am – D – G</button>
+  <p>Now the same numbers in C: C – Am – Dm – G. Read it off the table, no guessing:</p>
+  <div class="chords" data-chords="C:x32010, Am:x02210, Dm:xx0231, G:320003"></div>
+  <button class="play" data-progression="x32010 x02210 xx0231 320003 x32010" data-gap="1.2">Hear C – Am – Dm – G – C</button>
+  <div class="try">Play 1 – 6- – 2- – 5 in G, four strums each, around three times. Then play it in C. Notice the Em-to-Am and Am-to-Dm moves: your fingers barely travel, because chords in the same family share notes.</div>
+
+  <h2>Game: find the roots in G</h2>
+  <p>The game calls out G, A, B, C, D or E, the roots of the six chords in G. Find each one on the two bass strings, where your chord roots live.</p>
+  <div class="fretboard" data-frets="12" data-game="find" data-pool="G,A,B,C,D,E" data-strings="6,5" data-rounds="10"></div>
+
+  <div class="card">
+    <h3 style="margin-top:0">Today's 5-minute practice</h3>
+    <ol>
+      <li>Play the six chords in G in order: G, Am, Bm (small one is fine), C, D, Em, then G. Say the numbers: "1, 2-minus, 3-minus, 4, 5, 6-minus."</li>
+      <li>Say the pattern out loud three times: "Major, minor, minor, major, major, minor."</li>
+      <li>Play 1 – 6- – 2- – 5 in G, then in C.</li>
+      <li>Cover the table and name the 2-, 3- and 6- in the key of D. Check yourself.</li>
+      <li>Kid game: they call a number from 1 to 6, you play that chord in G. Bonus: they shout "happy!" or "sad!" before you strum.</li>
+    </ol>
+  </div>
+
+  <p style="color:var(--muted);font-size:.92rem">If you take the quiz, tap <b>Send my score to the coach</b> at the end so I can tune the next lesson to you.</p>
+
+  <div id="quiz-root"></div>
+  <script type="application/json" id="quiz">
+  {
+    "lesson": 18,
+    "title": "Lesson 18 quiz",
+    "questions": [
+      {"q":"In any major key, which chord numbers come out minor?","choices":["1, 4 and 5","2, 3 and 6","2, 5 and 6","3, 4 and 6"],"answer":1,"topic":"chords-in-key","explain":"1, 4 and 5 are major. 2, 3 and 6 are minor. Same pattern in every key."},
+      {"q":"Key of G. What's the 2 chord?","choices":["A","Am","Bm","Em"],"answer":1,"topic":"chords-in-key","explain":"G, A: the 2 is A. It's one of the minor spots, so Am."},
+      {"q":"Key of D. What's the 6 chord?","choices":["Bm","B","F♯m","Em"],"answer":0,"topic":"chords-in-key","explain":"D, E, F♯, G, A, B: the 6 is B, and the 6 is always minor. Bm."},
+      {"q":"Why does the 2 chord in the key of G come out minor?","choices":["Because its root is a sharp","Using only G-major notes, it's A, C, E, and C is just 3 frets above A","Because the second chord in a song is always minor","Because Am is easier to play than A"],"answer":1,"topic":"diatonic-quality","explain":"A major would need C♯, but the key of G only has a plain C. That small 3rd makes it minor."},
+      {"q":"Key of C. Which of these chords is NOT in the family?","choices":["Dm","F","E","Am"],"answer":2,"topic":"diatonic-quality","explain":"In C the 3 chord is Em. An E major chord needs G♯, and the key of C has no sharps."},
+      {"q":"Em uses the very same notes as which major scale? (That's why it's called that key's relative minor.)","choices":["E major","G major","C major","D major"],"answer":1,"topic":"relative-minor","explain":"Play the G major scale starting on E and you get E minor. Same notes, home moved to the 6."},
+      {"q":"Key of A. The chart reads 1 | 6- | 4 | 5. What do you play?","choices":["A, F♯m, D, E","A, F♯, D, E","A, Bm, D, E","A, F♯m, E, D"],"answer":0,"topic":"chart-to-chords","explain":"A, B, C♯, D, E, F♯: the 4 is D, the 5 is E, and the 6 is F♯, minor. A, F♯m, D, E."},
+      {"q":"Listen: G, then an E chord. Is that the 6 chord the key of G expects?","progression":"320003 022100","gap":"1.3","choices":["Yes, that's Em, the 6-","No, that's E major. The key of G expects Em"],"answer":1,"topic":"ear-major-minor","explain":"That second chord is bright: E major, with a G♯ in it. The family chord in G is Em, with a plain G."}
+    ]
+  }
+  </script>
+
+  <div class="next-prev"></div>
+  <p class="foot">Tomorrow: 7th chords. What the "7" in G7, D7 and A7 adds, and why a 5<sup>7</sup> pulls so hard toward home.</p>
+</div>
+</body>
+</html>
