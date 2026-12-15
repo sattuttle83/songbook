@@ -310,5 +310,22 @@
       "chart-to-chords",
       "ear-major-minor"
     ]
+  },
+  {
+    "n": 19,
+    "date": "2026-12-15",
+    "title": "7th chords: what the 7 adds, and why it pulls home",
+    "unit": "Unit 4 · How chords are built",
+    "minutes": 15,
+    "summary": "A 7 chord is root, 3rd, 5th plus the note two frets below the root. Spot the one finger that changes from D to D7, G to G7, A to A7 and E to E7, see the two half-step pulls from D7 into G, and read the 5⁷ in G, C, D, A and E.",
+    "file": "lessons/019-dominant-seven.html",
+    "topics": [
+      "flat-seven",
+      "seven-chord-spelling",
+      "seven-chord-shapes",
+      "five-seven",
+      "dominant-pull",
+      "ear-seven-chord"
+    ]
   }
 ]
