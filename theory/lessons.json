@@ -344,5 +344,22 @@
       "dominant-pull",
       "ear-turnaround"
     ]
+  },
+  {
+    "n": 21,
+    "date": "2026-12-17",
+    "title": "The 6- joins the band: 1 – 6- – 4 – 5 and 1 – 5 – 6- – 4",
+    "unit": "Unit 5 · Country & gospel progressions",
+    "minutes": 15,
+    "summary": "Add the minor 6 to the 1, 4 and 5 and you get two four-chord loops: the old 1 – 6- – 4 – 5 and the newer 1 – 5 – 6- – 4. See why Em slides in after G, hear the walking bass line, and play both loops in G, C, D, A and E (with the capo for A and E).",
+    "file": "lessons/021-one-six-four-five.html",
+    "topics": [
+      "one-six-four-five",
+      "one-five-six-four",
+      "chords-in-key",
+      "relative-minor",
+      "capo-fret",
+      "ear-progression-order"
+    ]
   }
 ]

@@ -58,7 +58,7 @@ Quiz results arrive as GitHub issues titled `Results: Lesson N — X/Y` (the stu
 
 **Unit 5 · Country & gospel progressions**
 21. 1-4-5 and the "turnaround" ✅ (published as Lesson 20; ending vs. turning around by ear, three turnarounds (1 | 5⁷, 1 | 1 5⁷, and the classic 1 4 | 1 5⁷), its G-C-G-D bass line, the classic in G/C/D/A/E, the turnaround as an intro, an 8-bar verse played turn-turn-end)
-22. 1-6m-4-5 and 1-5-6m-4
+22. 1-6m-4-5 and 1-5-6m-4 ✅ (published as Lesson 21; both loops by ear, G vs. Em string by string (three strings stay, the rest move to E), the G-E-C-D walking bass, both loops in G/C/D/A/E with capo 2 + G shapes for A and capo 2 + D shapes for E, 6- – 4 – 1 – 5 as loop 2 started on the 6-, verse-on-loop-1 / chorus-on-loop-2 chart)
 23. The 2-5-1 and the secondary dominant (the "II7" in old country and gospel)
 24. Picking out a song's key and chords from a chord sheet
 25. Friday: transpose a progression for a different voice, with and without the capo
@@ -125,3 +125,4 @@ Widgets provided by `assets/course.js`:
 - 2026-12-14 (Mon): Lesson 18 (the chords in a key: which come out major, which come out minor) published. No results issues, so followed the plan. New topic slugs: `chords-in-key`, `diatonic-quality`, `relative-minor`. Small Bm (xx4432) introduced. Tuesday continues with syllabus #19 (7th chords); Friday 12/18 is the review (syllabus #20: build and name chords).
 - 2026-12-15 (Tue): Lesson 19 (7th chords: what the 7 adds, and why it pulls home) published. No results issues, so followed the plan. New topic slugs: `flat-seven`, `seven-chord-spelling`, `seven-chord-shapes`, `dominant-pull`, `ear-seven-chord`. Wed/Thu start Unit 5 (#21 the 1-4-5 turnaround, #22 1-6m-4-5 / 1-5-6m-4); Friday 12/18 is the review (syllabus #20: build and name chords, including 7ths).
 - 2026-12-16 (Wed): Lesson 20 (the turnaround: the bar that sends you back to the top) published. No results issues, so followed the plan. New topic slugs: `turnaround`, `turnaround-keys`, `ending-vs-turnaround`, `ear-turnaround`. Thursday continues with syllabus #22 (1-6m-4-5 and 1-5-6m-4); Friday 12/18 is the review (syllabus #20: build and name chords, plus the turnaround).
+- 2026-12-17 (Thu): Lesson 21 (the 6- joins the band: 1 – 6- – 4 – 5 and 1 – 5 – 6- – 4) published. No results issues, so followed the plan. New topic slugs: `one-six-four-five`, `one-five-six-four`, `ear-progression-order`. Friday 12/18 is the review (syllabus #20: build and name chords, plus the turnaround and today's two loops).
