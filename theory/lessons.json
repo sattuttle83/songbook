@@ -361,5 +361,25 @@
       "capo-fret",
       "ear-progression-order"
     ]
+  },
+  {
+    "n": 22,
+    "date": "2026-12-18",
+    "title": "Friday review: build a chord, name a chord, play it around",
+    "unit": "Unit 4 · How chords are built",
+    "minutes": 15,
+    "summary": "One recipe builds major, minor and 7 chords (A, Am, A7; D and E too), and run backwards it names a chord from its notes. Then a verse on 1 – 6- – 4 – 5 and a chorus on 1 – 5 – 6- – 4 with the classic turnaround, played in D and in G.",
+    "file": "lessons/022-friday-review-build-name-chords.html",
+    "topics": [
+      "triad-spelling",
+      "minor-triad",
+      "flat-seven",
+      "name-the-chord",
+      "diatonic-quality",
+      "five-seven",
+      "one-six-four-five",
+      "turnaround-keys",
+      "ear-seven-chord"
+    ]
   }
 ]
