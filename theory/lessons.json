@@ -381,5 +381,21 @@
       "turnaround-keys",
       "ear-seven-chord"
     ]
+  },
+  {
+    "n": 23,
+    "date": "2026-12-21",
+    "title": "The 2-5-1, and the major 2 that sets up the 5",
+    "unit": "Unit 5 · Country & gospel progressions",
+    "minutes": 15,
+    "summary": "Put a chord in front of the 5⁷ that leans toward it: the minor 2 gives the smooth 2-5-1 (Am – D7 – G), and the major 2⁷ (A7, a borrowed \"secondary dominant\") gives the old-time country and gospel sound. Hear the C♯ – C – B line slide down the B string, and play both in G, C, D, A and E.",
+    "file": "lessons/023-two-five-one.html",
+    "topics": [
+      "two-five-one",
+      "two-seven",
+      "secondary-dominant",
+      "dominant-pull",
+      "ear-two-seven"
+    ]
   }
 ]
